@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Accedian Clone Project
 
-## Getting Started
+A full-stack web application inspired by Accedian, designed to demonstrate modern web development practices including frontend UI, backend APIs, and integration of AI-powered features.
 
-First, run the development server:
+Features
 
-```bash
+- Responsive UI built with modern frontend frameworks
+- REST API integration
+- Modular backend architecture
+- Scalable project structure
+- AI-assisted development workflow
+
+Setup Instructions
+
+1. Clone the Repository
+
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
+2. Install Dependencies
+
+Frontend
+
+cd frontend
+npm install
+
+cd backend
+npm install
+
+3. Run the Application
+
+**Start Backend**
+
+cd backend
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Start Frontend**
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+cd frontend
+npm start
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Access the App
 
-## Learn More
+http://localhost:3000
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Approach Taken**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The project follows a modular full-stack architecture:
 
-## Deploy on Vercel
+- Frontend built using React for component-based UI
+- Backend designed with RESTful APIs
+- Separation of concerns (routes, controllers, services)
+- Clean and scalable structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**AI Usage Explanation**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+AI was actively involved in multiple stages of development:
+
+Code Generation:
+Used to generate initial implementations for frontend components and backend APIs
+UI Development:
+Assisted in creating responsive layouts, structuring components, and improving user experience
+Backend Logic:
+Helped design API routes, request handling, and modular backend structure
+Debugging & Optimization:
+Identified errors, suggested fixes, and improved performance and readability of code
+
+**Improvements**
+
+- Performance optimization
+- Authentication (JWT)
+- Testing (unit + integration)
+- Deployment with Docker & CI/CD
+- Real-time features
