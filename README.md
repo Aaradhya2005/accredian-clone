@@ -14,7 +14,7 @@ Setup Instructions
 
 1. Clone the Repository
 
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Aaradhya2005/accredian-clone
 cd your-repo-name
 
 2. Install Dependencies
